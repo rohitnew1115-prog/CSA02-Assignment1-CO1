@@ -1,0 +1,15 @@
+zero: PASS 5000 paise
+below first: PASS 5900 paise
+first boundary: PASS 6000 paise
+above first: PASS 6150 paise
+below second: PASS 7350 paise
+second boundary: PASS 7500 paise
+above second: PASS 7700 paise
+rollover: PASS 5500 paise
+decreasing: PASS rejected (decreasing reading)
+meter range: PASS rejected (meter range)
+bad connection: PASS rejected (connection)
+bad period: PASS rejected (period)
+commercial peak: PASS 7400 paise
+ambiguous rollover: PASS rejected (ambiguous rollover)
+processed=100009 rejected=5 failures=0
