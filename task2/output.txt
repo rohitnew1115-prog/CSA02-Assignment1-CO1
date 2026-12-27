@@ -1,0 +1,4 @@
+sizeof int=4 unsigned=4 int64_t=8 float=4 double=8
+INT_MIN=-2147483648 INT_MAX=2147483647 UINT_MAX=4294967295 FLT_DIG=6 DBL_DIG=15
+ten additions of 0.1 = 0.99999999999999989; integer paise = 100
+rollover usage=5
