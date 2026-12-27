@@ -1,5 +1,7 @@
 # Municipal Water Billing — Assignment 1, CO1
 
+GitHub repository: https://github.com/rohitnew1115-prog/CSA02-Assignment1-CO1
+
 Course CSA02, C Programming. 
 
 ## Build and run
@@ -64,3 +66,7 @@ Modify the design for district use while retaining the validated calculation. St
 
 The central design decision was to represent money in integer paise and keep the tariff definitions separate from the calculation. This makes the rounding policy explicit and reduces the chance of changing only one rate. The floating-point experiment exposed a small discrepancy after repeated additions of 0.1. Although the displayed amount may look correct after formatting, the stored result can differ from the mathematical value. The billing calculation avoids that issue by using whole paise and integer rates. Another important boundary is a decreasing meter reading. Without a confirmed rollover flag, the calculation rejects it because the decrease could also represent a data error. The tests cover both valid rollover and an unconfirmed decrease. A future version should record meter timestamps and tariff versions alongside each bill. Those fields would help detect duplicate readings and reproduce historical bills after rates change. Larger batches should also use checked accumulation and persistent rejection logs so that unusual records can be reviewed without interrupting the entire processing run.
 
+
+## Repository link
+
+https://github.com/rohitnew1115-prog/CSA02-Assignment1-CO1
