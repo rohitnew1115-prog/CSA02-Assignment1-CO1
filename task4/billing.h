@@ -1,5 +1,6 @@
 #ifndef WATER_BILLING_H
 #define WATER_BILLING_H
+#include <stddef.h>
 #include "../task3/config.h"
 typedef struct {
     unsigned previous,current;

@@ -1,0 +1,4 @@
+Requested native build: gcc -Wall -Wextra -std=c11 task4/main.c -o water
+GCC was unavailable in this environment. The recorded earlier native build used zig cc -std=c11 -Wall -Wextra -O0 task4/main.c -o program.exe and reported no warnings. See task4/build.txt and task4/tests.txt for native evidence.
+Current C11 test build: zig cc -target wasm32-freestanding -std=c11 -Wall -Wextra -O1 -nostdlib -Wl,--no-entry task5/wasm_bridge.c -o c-wasm-test.wasm
+The final WebAssembly build emitted no warnings. An isolated header compilation initially reported an undeclared NULL. Adding stddef.h to billing.h corrected the error. The compiled calculation passed the cases below. The native GCC command remains to be verified on the department environment.

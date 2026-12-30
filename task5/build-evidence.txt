@@ -1,0 +1,3 @@
+Build: zig cc -target wasm32-freestanding -std=c11 -Wall -Wextra -O1 -nostdlib -Wl,--no-entry task5/wasm_bridge.c -o c-wasm-test.wasm
+Run: node task5/run-wasm-tests.js c-wasm-test.wasm
+Final build completed without warnings. The C functions ran in Node WebAssembly. Native GCC was unavailable. The native C test driver is task5/interval_tests.c.
